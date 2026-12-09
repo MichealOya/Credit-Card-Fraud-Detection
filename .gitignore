@@ -1,0 +1,6 @@
+Data/creditcard.csv
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+Models/*.pkl
+.ipynb_checkpoints/
